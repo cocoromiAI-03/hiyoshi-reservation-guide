@@ -100,7 +100,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel="icon" href="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" />
 <meta name="msapplication-TileImage" content="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" />
-<link rel="stylesheet" id="wp-custom-css" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/additional-published.css?ver=9eaa4a2a82635ba3" media="all">
+<link rel="stylesheet" id="wp-custom-css" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/additional-published.css?ver=763746bd87c683d8" media="all">
 <script id="tablet-band-rt">
 (function () {
   'use strict';
@@ -360,17 +360,19 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</header>
 
 <div>
-<!-- 予約・受診方法について（試作 v0.3.4・2026-11-30・配色＝配色見本ベージュ版の消化器ページのピンク。画面下の予約バー・PAGE TOP・上のグロナビもこのページだけ消化器の色。WEB予約のボタンとアイコンは日吉サイトの黄色。v0.3.4 で予約の手順の文言を院の指示どおりに訂正）：消化器内科ページの内容を、仙台の予約案内ページの構成で組み直したもの。CSSは #hrg の中だけに効く。見出し(h1)・パンくず・予約バー・フッターはテーマが出す -->
+<!-- 予約・受診方法について（試作 v0.4.0・2026-11-30・配色＝茶×ゴールド（参考：武蔵小杉の内視鏡クリニックのサイトの色づかい。こげ茶の地・黄土色のゴールド・角ばった茶のボタン・WEB予約は紺・上のメニューは浮いたら7割の透け）・明朝体。上のグロナビ・画面下の予約バー・PAGE TOP・本文の下の予約の区画・フッターもこのページだけこの色。v0.3.4 で予約の手順の文言を院の指示どおりに訂正）：消化器内科ページの内容を、仙台の予約案内ページの構成で組み直したもの。CSSは #hrg の中だけに効く。見出し(h1)・パンくず・予約バー・フッターはテーマが出す -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700&display=swap">
 <style>
-#hrg{--ink:#332C2D;--muted:#6C6062;--line:#E6DFDD;--line-pink:#FFD2D6;--beige:#F6F2F0;--tint:#FFF4F5;--tint-2:#FFF8F9;--card:#FFFFFF;--pink:#FFA0A7;--pink-deep:#E77984;--pink-mid:#DF6E7B;--pink-text:#C2455A;--pink-strong:#A43B48;--head:#B87378;--on-pink:#622127;--web:#F2B429;--web-ink:#3D2A12;--band-bg:linear-gradient(90deg,#FFA0A7 0%,#E77984 100%);--linec:#087A36;--linec-ink:#FFFFFF;--shadow:0 1px 2px rgba(51,44,45,.06),0 8px 22px rgba(184,115,120,.12);--font-en:"Montserrat",system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.85;letter-spacing:.02em;text-align:left}
+#hrg{--ink:#1D1717;--muted:#5E534B;--line:#DDD5CA;--line-gold:#BDA18D;--beige:#F6F2EC;--tint:#F1EBE1;--tint-2:#FAF8F4;--card:#FFFFFF;--dark:#251B14;--brown:#4B311E;--brown-line:#60432E;--brown-hover:#5C3D26;--gold:#8B6D31;--gold-light:#C9A96E;--on-dark:#FFFFFF;--web:#2B2852;--web-line:#332F62;--web-ink:#FFFFFF;--band-bg:#251B14;--linec:#087A36;--linec-ink:#FFFFFF;--shadow:0 1px 2px rgba(37,27,20,.06),0 10px 24px rgba(75,49,30,.10);--font-serif:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif;--font-en:var(--font-serif);color:var(--ink);font-family:var(--font-serif);font-size:16px;line-height:1.9;letter-spacing:.05em;line-break:strict;text-align:left}
 #hrg *,#hrg *::before,#hrg *::after{box-sizing:border-box}
-#hrg h2,#hrg h3,#hrg h4,#hrg h5{margin:0;padding:0;border:0;background:none;line-height:1.45;text-wrap:balance;font-size:inherit;letter-spacing:.02em}
+#hrg h2,#hrg h3,#hrg h4,#hrg h5{margin:0;padding:0;border:0;background:none;line-height:1.45;text-wrap:balance;font-size:inherit;font-family:inherit;letter-spacing:.06em}
 #hrg h2::before,#hrg h2::after,#hrg h3::before,#hrg h3::after,#hrg h4::before,#hrg h4::after,#hrg li::before,#hrg li::after{content:none}
 #hrg p{margin:0;padding:0}
 #hrg ul,#hrg ol{margin:0;padding:0;list-style:none}
 #hrg li{margin:0;padding:0;list-style:none}
-#hrg a{color:var(--pink-text)}
-#hrg a:focus-visible,#hrg summary:focus-visible{outline:3px solid var(--pink-text);outline-offset:2px}
+#hrg a{color:var(--gold)}
+#hrg a:focus-visible,#hrg summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #hrg [id]{scroll-margin-top:110px}
 #hrg .ico{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #hrg .en{font-family:var(--font-en);letter-spacing:.12em;text-transform:uppercase}
@@ -382,97 +384,104 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #hrg .main{min-width:0;display:flex;flex-direction:column;gap:44px}
 #hrg .block{display:flex;flex-direction:column;gap:20px}
 
-#hrg .band-h{background:var(--band-bg);color:var(--on-pink);font-size:clamp(18.4px,2.6vw,24px);font-weight:700;padding:13.6px 19.2px 13.6px 52.8px;position:relative}
-#hrg .band-h::before{content:"";position:absolute;left:17.6px;top:50%;width:21.6px;height:21.6px;transform:translateY(-50%);border:2px solid currentColor;border-radius:50%;opacity:.9}
-#hrg .band-h::after{content:"";position:absolute;left:calc(17.6px + 7.68px);top:50%;width:6.4px;height:6.4px;transform:translateY(-50%);background:currentColor;border-radius:50%}
-#hrg .lead strong{color:var(--pink-text)}
+#hrg .band-h{background:var(--band-bg);color:var(--on-dark);font-size:clamp(18.4px,2.6vw,24px);font-weight:600;letter-spacing:.1em;padding:13.6px 19.2px 13.6px 52.8px;position:relative;border-bottom:2px solid var(--gold)}
+#hrg .band-h::before{content:"";position:absolute;left:17.6px;top:50%;width:21.6px;height:21.6px;transform:translateY(-50%);border:2px solid var(--gold-light);border-radius:50%}
+#hrg .band-h::after{content:"";position:absolute;left:calc(17.6px + 7.68px);top:50%;width:6.4px;height:6.4px;transform:translateY(-50%);background:var(--gold-light);border-radius:50%}
+#hrg .lead strong{color:var(--gold)}
 
-#hrg .h4{align-self:flex-start;display:flex;align-items:baseline;gap:9.6px;color:var(--head);font-size:clamp(18.72px,2.4vw,21.12px);font-weight:700;padding:3.2px 6.4px 5.6px 0;border-bottom:2px solid var(--pink)}
-#hrg .h4 .step{flex:none;display:inline-grid;place-items:center;width:27.2px;height:27.2px;border-radius:50%;background:var(--pink);color:var(--on-pink);font-family:var(--font-en);font-size:15.2px;font-weight:700;transform:translateY(2.4px)}
+#hrg .h4{align-self:flex-start;display:flex;align-items:baseline;gap:9.6px;color:var(--brown);font-size:clamp(18.72px,2.4vw,21.12px);font-weight:600;padding:3.2px 6.4px 6.4px 0;border-bottom:1px solid var(--gold)}
+#hrg .h4 .step{flex:none;display:inline-grid;place-items:center;width:27.2px;height:27.2px;border-radius:50%;background:var(--gold);color:var(--on-dark);font-family:var(--font-en);font-size:15.2px;font-weight:700;transform:translateY(2.4px)}
 #hrg .h5{display:flex;align-items:center;gap:8.8px;font-size:16px;font-weight:700;color:var(--ink)}
-#hrg .h5::before{content:"";width:10.4px;height:10.4px;background:var(--pink);transform:rotate(45deg);flex:none}
+#hrg .h5::before{content:"";width:10.4px;height:10.4px;background:var(--gold);transform:rotate(45deg);flex:none}
 
 #hrg .bg-block{background:var(--beige);padding:24px}
 #hrg .border-block{border:3px solid var(--beige);padding:24px;display:flex;flex-direction:column;gap:17.6px}
 
 #hrg .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:640px){#hrg .choices{grid-template-columns:minmax(0,1fr)}}
-#hrg .choice{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12.8px;padding:17.6px 16px;background:var(--card);border:2px solid var(--pink);text-decoration:none;color:var(--ink);overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease,background-color .15s ease}
+#hrg .choice{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12.8px;padding:17.6px 16px;background:var(--card);border:1px solid var(--line-gold);text-decoration:none;color:var(--ink);overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease,background-color .15s ease}
 #hrg .choice:hover{transform:translateY(-2px);background:var(--tint-2)}
-#hrg .choice-ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:var(--on-pink)}
+#hrg .choice-ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--brown);color:var(--gold-light)}
 #hrg .choice-ico .ico{width:25.6px;height:25.6px}
-#hrg .choice b{display:block;font-size:clamp(17.6px,2.2vw,20.8px);color:var(--pink-text);line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+#hrg .choice b{display:block;font-size:clamp(17.6px,2.2vw,20.8px);color:var(--gold);line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
 #hrg .choice small{display:block;color:var(--muted);font-size:13.6px;line-height:1.5;margin-top:3.2px}
-#hrg .chev{width:30.4px;height:30.4px;border-radius:50%;border:1.5px solid var(--pink);display:grid;place-items:center;color:var(--pink-text)}
+#hrg .chev{width:30.4px;height:30.4px;border-radius:50%;border:1px solid var(--line-gold);display:grid;place-items:center;color:var(--gold)}
 #hrg .chev .ico{width:15.2px;height:15.2px}
 
-#hrg .node{align-self:center;display:flex;align-items:center;gap:9.6px;background:var(--pink);color:var(--on-pink);font-weight:700;font-size:17.6px;padding:9.6px 22.4px;border-radius:999px}
-#hrg .node .ico{width:22.4px;height:22.4px}
+#hrg .node{align-self:center;display:flex;align-items:center;gap:9.6px;background:var(--brown);color:var(--on-dark);font-weight:600;font-size:17.6px;letter-spacing:.1em;padding:9.6px 24px;border:2px solid var(--brown-line)}
+#hrg .node .ico{width:22.4px;height:22.4px;color:var(--gold-light)}
 #hrg .tree{display:flex;flex-direction:column;align-items:center}
-#hrg .tree-stem{width:2px;height:22px;background:var(--pink)}
+#hrg .tree-stem{width:1px;height:22px;background:var(--line-gold)}
 #hrg .branches{position:relative;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-top:22px}
-#hrg .branches::before{content:"";position:absolute;top:0;height:2px;background:var(--pink);left:calc((100% - 32px)/6);right:calc((100% - 32px)/6)}
+#hrg .branches::before{content:"";position:absolute;top:0;height:1px;background:var(--line-gold);left:calc((100% - 32px)/6);right:calc((100% - 32px)/6)}
 #hrg .branch{position:relative}
-#hrg .branch::before{content:"";position:absolute;top:-22px;left:calc(50% - 1px);width:2px;height:22px;background:var(--pink)}
-#hrg .branch a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9.6px;height:100%;padding:15.2px 16px;background:var(--tint-2);border:2px solid var(--line-pink);color:var(--ink);text-decoration:none;line-height:1.45}
+#hrg .branch::before{content:"";position:absolute;top:-22px;left:calc(50% - .5px);width:1px;height:22px;background:var(--line-gold)}
+#hrg .branch a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9.6px;height:100%;padding:15.2px 16px;background:var(--tint-2);border:1px solid var(--line);color:var(--ink);letter-spacing:.02em;text-decoration:none;line-height:1.45}
 #hrg .branch a:hover{background:var(--tint)}
-#hrg .branch b{color:var(--pink-text);font-size:17.28px}
+#hrg .branch b{color:var(--gold);font-size:17.28px}
 #hrg .branch small{display:block;color:var(--muted);font-size:12.8px}
 @media (max-width:700px){
   #hrg .tree{align-items:stretch}
   #hrg .node{align-self:flex-start}
-  #hrg .tree-stem{margin-left:22px}
+  #hrg .tree-stem{margin-left:22.5px}
   #hrg .branches{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:12px;padding-left:44px}
   #hrg .branches::before{display:none}
-  #hrg .branch::before{top:50%;left:-22px;width:22px;height:2px}
-  #hrg .branch::after{content:"";position:absolute;left:-22px;top:-12px;width:2px;height:calc(50% + 13px);background:var(--pink)}
+  #hrg .branch::before{top:50%;left:-22px;width:22px;height:1px}
+  #hrg .branch::after{content:"";position:absolute;left:-22px;top:-12px;width:1px;height:calc(50% + 13px);background:var(--line-gold)}
 }
 
 #hrg .checks{background:var(--beige);padding:19.2px 22.4px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,272px),1fr));gap:8.8px 24px}
 #hrg .checks li{display:flex;gap:9.6px;align-items:flex-start;line-height:1.6}
-#hrg .checks li::before{content:"";flex:none;width:16.8px;height:16.8px;margin-top:3.52px;background:var(--pink-mid) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/80% no-repeat;border-radius:2px}
-#hrg .checks a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:3px}
-#hrg .checks a:hover{color:var(--pink-text)}
+#hrg .checks li::before{content:"";flex:none;width:16.8px;height:16.8px;margin-top:3.52px;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/80% no-repeat;border-radius:2px}
+#hrg .checks a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-gold);text-underline-offset:3px}
+#hrg .checks a:hover{color:var(--gold)}
 
-#hrg .note{border-left:4px solid var(--pink);background:var(--tint-2);padding:16px 19.2px;display:flex;flex-direction:column;gap:8px}
-#hrg .note strong{color:var(--pink-text)}
+#hrg .note{border-left:3px solid var(--gold);background:var(--tint-2);padding:16px 19.2px;display:flex;flex-direction:column;gap:8px}
+#hrg .note strong{color:var(--gold)}
 
 #hrg .reserve{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:720px){#hrg .reserve{grid-template-columns:minmax(0,1fr)}}
-#hrg .rbtn{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:57.6px;padding:11.2px 32px 11.2px 12.8px;background:var(--card);border:1px solid var(--pink);color:var(--pink-text);text-decoration:none;font-weight:700;line-height:1.35;text-align:center}
+#hrg .rbtn{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:57.6px;padding:11.2px 32px 11.2px 12.8px;background:var(--brown);border:2px solid var(--brown-line);color:var(--on-dark);text-decoration:none;font-weight:600;letter-spacing:.08em;line-height:1.35;text-align:center;transition:background-color .2s ease,filter .2s ease}
 #hrg .rbtn::after{content:"";position:absolute;right:13.6px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
-#hrg .rbtn:hover{background:var(--tint-2)}
+#hrg .rbtn:hover{background:var(--brown-hover)}
 #hrg .rbtn .tag{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
 #hrg .rbtn .tag .ico{width:16.8px;height:16.8px}
-#hrg .rbtn.web{background:var(--web);border-color:var(--web);color:var(--web-ink)}
-#hrg .rbtn.web:hover{background:var(--web);filter:brightness(1.05)}
+#hrg .rbtn.web{background:var(--web);border-color:var(--web-line);color:var(--web-ink)}
+#hrg .rbtn.web:hover{background:var(--web);filter:brightness(1.25)}
 #hrg .rbtn.web small{color:var(--web-ink)}
-#hrg .rbtn.web .tag{background:var(--web-ink);color:var(--web)}
-#hrg .rbtn.line .tag{background:var(--linec);color:var(--linec-ink)}
-#hrg .rbtn.tel .tag{background:var(--beige);color:var(--pink-text)}
-#hrg .rbtn small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+#hrg .rbtn.web .tag{background:rgba(255,255,255,.14);color:var(--web-ink)}
+#hrg .rbtn.line{background:var(--linec);border-color:var(--linec);color:var(--linec-ink)}
+#hrg .rbtn.line:hover{background:var(--linec);filter:brightness(1.12)}
+#hrg .rbtn.line .tag{background:rgba(255,255,255,.16);color:var(--linec-ink)}
+#hrg .rbtn.tel{background:var(--card);border:1px solid var(--line-gold);color:var(--brown)}
+#hrg .rbtn.tel:hover{background:var(--tint-2)}
+#hrg .rbtn.tel .tag{background:var(--tint);color:var(--gold)}
+#hrg .rbtn.tel small{color:var(--muted)}
+#hrg .rbtn small{display:block;font-weight:400;font-size:12px;color:rgba(255,255,255,.85)}
 #hrg .rbtn.tel b{font-family:var(--font-en);font-size:18.4px;letter-spacing:.04em;white-space:nowrap}
 #hrg .morelink{align-self:flex-end;display:inline-flex;align-items:center;gap:4.8px;font-size:14.4px;font-weight:500}
 
 #hrg .points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
 @media (max-width:720px){#hrg .points{grid-template-columns:minmax(0,1fr)}}
 #hrg .point{border:1px solid var(--line);background:var(--card);padding:14.4px 16px;display:flex;flex-direction:column;gap:4.8px}
-#hrg .point dt{font-size:12.8px;font-weight:700;color:var(--pink-text);display:flex;align-items:center;gap:6.4px;margin:0}
-#hrg .point dt::before{content:"";width:7.2px;height:7.2px;border-radius:50%;background:var(--pink)}
+#hrg .point dt{font-size:12.8px;font-weight:700;color:var(--gold);display:flex;align-items:center;gap:6.4px;margin:0}
+#hrg .point dt::before{content:"";width:7.2px;height:7.2px;border-radius:50%;background:var(--gold)}
 #hrg .point dd{margin:0;line-height:1.6}
 
 #hrg details.flow{border:1px solid var(--line);background:var(--card)}
 #hrg details>summary{list-style:none;cursor:pointer}
 #hrg details>summary::-webkit-details-marker{display:none}
 #hrg details.flow>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13.6px 17.6px;font-weight:700}
-#hrg .pm{flex:none;position:relative;width:22.4px;height:22.4px;border-radius:50%;background:var(--pink)}
-#hrg .pm::before,#hrg .pm::after{content:"";position:absolute;left:50%;top:50%;background:var(--on-pink);transform:translate(-50%,-50%)}
+#hrg .pm{flex:none;position:relative;width:22.4px;height:22.4px;border-radius:50%;background:var(--gold)}
+#hrg .pm::before,#hrg .pm::after{content:"";position:absolute;left:50%;top:50%;background:var(--on-dark);transform:translate(-50%,-50%)}
 #hrg .pm::before{width:11.2px;height:2px}
 #hrg .pm::after{width:2px;height:11.2px;transition:transform .2s ease}
 #hrg details[open]>summary .pm::after{transform:translate(-50%,-50%) scaleY(0)}
+#hrg details.flow>summary{background:var(--gold);color:var(--on-dark);font-weight:600;letter-spacing:.08em}
+#hrg details.flow .pm{background:transparent;border:1px solid rgba(255,255,255,.8)}
 #hrg .steps{display:grid;padding:0 17.6px 16px}
 #hrg .steps li{display:grid;grid-template-columns:83.2px minmax(0,1fr);gap:3.2px 16px;padding:12px 0;border-top:1px dashed var(--line)}
-#hrg .steps .sn{font-family:var(--font-en);font-size:12.48px;font-weight:700;letter-spacing:.08em;color:var(--pink-text);padding-top:2.4px}
+#hrg .steps .sn{font-family:var(--font-en);font-size:12.48px;font-weight:700;letter-spacing:.08em;color:var(--gold);padding-top:2.4px}
 #hrg .steps b{display:block;line-height:1.5}
 #hrg .steps span{color:var(--muted);font-size:14.72px;line-height:1.6}
 @media (max-width:480px){#hrg .steps li{grid-template-columns:minmax(0,1fr)}}
@@ -480,7 +489,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #hrg .price{overflow-x:auto}
 #hrg .price table{width:100%;border-collapse:collapse;background:var(--card);margin:0}
 #hrg .price th,#hrg .price td{border:1px solid var(--line);padding:10.4px 14.4px;text-align:left;line-height:1.5;background:none;color:var(--ink);font-weight:500;vertical-align:middle}
-#hrg .price thead th{background:var(--beige);font-size:13.6px;font-weight:700}
+#hrg .price thead th{background:var(--dark);color:var(--on-dark);border-color:var(--dark);font-size:13.6px;font-weight:600;letter-spacing:.08em}
 #hrg .price td.yen{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #hrg .price td.yen b{font-family:var(--font-en);font-size:17.6px;font-weight:700}
 @media (max-width:480px){#hrg .price th,#hrg .price td{padding:8.8px 9.6px;font-size:14.4px}#hrg .price td.yen b{font-size:16px}}
@@ -488,100 +497,131 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 #hrg .sub-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
 #hrg .sub-card{display:flex;flex-direction:column;gap:5.6px;padding:16px 17.6px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink)}
-#hrg .sub-card b{color:var(--pink-text);display:flex;align-items:center;justify-content:space-between;gap:8px}
+#hrg .sub-card b{color:var(--gold);display:flex;align-items:center;justify-content:space-between;gap:8px}
 #hrg .sub-card span{font-size:14.4px;color:var(--muted);line-height:1.6}
-#hrg .sub-card:hover{border-color:var(--pink)}
+#hrg .sub-card:hover{border-color:var(--gold)}
 
 #hrg .qa-list{display:flex;flex-direction:column;gap:9.6px}
 #hrg details.qa{border-bottom:1px solid var(--line)}
-#hrg details.qa>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12.8px;align-items:center;padding:14.4px 3.2px;font-weight:700;color:var(--pink-text);font-size:16.8px;line-height:1.5}
-#hrg .qa-mark{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-en);font-weight:700;background:var(--pink);color:var(--on-pink);flex:none}
+#hrg details.qa>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12.8px;align-items:center;padding:14.4px 3.2px;font-weight:600;color:var(--brown);font-size:16.8px;line-height:1.5}
+#hrg .qa-mark{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-en);font-weight:700;background:var(--gold);color:var(--on-dark);flex:none}
 #hrg .qa-a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12.8px;padding:0 3.2px 17.6px}
-#hrg .qa-a .qa-mark{background:var(--tint);color:var(--pink-text)}
+#hrg .qa-a .qa-mark{background:var(--tint);color:var(--brown)}
 #hrg .qa-a p{padding-top:3.2px}
 
 #hrg .aside{min-width:0}
 #hrg .aside-inner{position:sticky;top:110px;display:flex;flex-direction:column;gap:16px}
 #hrg .side-card{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
-#hrg .side-card h2{background:var(--band-bg);color:var(--on-pink);font-size:15.2px;padding:10.4px 16px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
-#hrg .side-card h2 .en{font-size:9.6px;opacity:.7}
+#hrg .side-card h2{background:var(--band-bg);color:var(--on-dark);font-size:15.2px;padding:10.4px 16px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+#hrg .side-card h2 .en{font-size:9.6px;color:var(--gold-light)}
 #hrg .side-body{padding:16px;display:flex;flex-direction:column;gap:11.2px}
-#hrg .side-catch{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;font-weight:700;line-height:1.35;color:var(--pink-text)}
+#hrg .side-catch{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;font-weight:700;line-height:1.35;color:var(--gold)}
 #hrg .side-catch i{font-style:normal;color:var(--muted);font-weight:400}
-#hrg .side-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;text-decoration:none;font-weight:700;border-radius:999px}
-#hrg .side-btn.web{background:var(--web);color:var(--web-ink)}
-#hrg .side-btn.line{background:var(--linec);color:var(--linec-ink)}
+#hrg .side-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;text-decoration:none;font-weight:600;letter-spacing:.08em}
+#hrg .side-btn.web{background:var(--web);color:var(--web-ink);border:2px solid var(--web-line)}
+#hrg .side-btn.line{background:var(--linec);color:var(--linec-ink);border:2px solid var(--linec)}
 #hrg .side-tel{display:flex;flex-direction:column;align-items:center;gap:1.6px;padding:9.6px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
-#hrg .side-tel b{font-family:var(--font-en);font-size:21.6px;font-weight:700;letter-spacing:.04em;color:var(--pink-text);display:flex;align-items:center;gap:5.6px}
+#hrg .side-tel b{font-family:var(--font-en);font-size:21.6px;font-weight:700;letter-spacing:.04em;color:var(--gold);display:flex;align-items:center;gap:5.6px}
 #hrg .side-tel small{font-size:11.52px;color:var(--muted)}
 #hrg .side-list{display:flex;flex-direction:column;gap:7.2px;font-size:14.4px}
 #hrg .side-list li{display:flex;gap:8px;line-height:1.5}
-#hrg .side-list li::before{content:"";flex:none;width:7.2px;height:7.2px;margin-top:8px;border-radius:50%;background:var(--pink)}
+#hrg .side-list li::before{content:"";flex:none;width:7.2px;height:7.2px;margin-top:8px;border-radius:50%;background:var(--gold)}
 #hrg .side-doc{display:flex;flex-direction:column;gap:2.4px;font-size:14.4px;line-height:1.5}
 #hrg .side-doc b{font-size:17.6px}
 #hrg .side-links{display:flex;flex-direction:column;gap:4.8px;font-size:13.6px}
 @media (max-width:1180px){#hrg .aside-inner{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,288px),1fr))}}
 
-#hrg .intro{background:var(--beige);border-top:1px solid var(--line)}
+#hrg .intro{background:var(--dark);border-top:2px solid var(--gold)}
 #hrg .intro .hrg-wrap{padding-block:56px}
 #hrg .sec-title{text-align:center;display:flex;flex-direction:column;gap:3.2px;margin-bottom:32px}
-#hrg .sec-title h2{font-size:clamp(22.4px,3.4vw,30.4px);font-weight:700;color:var(--head)}
-#hrg .sec-title .en{color:var(--pink-strong);font-size:12.8px}
-#hrg .sec-title p{color:var(--muted);font-size:14.4px;margin-top:4.8px}
+#hrg .sec-title h2{font-size:clamp(22.4px,3.4vw,30.4px);font-weight:600;letter-spacing:.12em;color:var(--on-dark)}
+#hrg .sec-title .en{color:var(--gold-light);font-size:12.8px}
+#hrg .sec-title p{color:#D8D3CB;font-size:14.4px;margin-top:4.8px}
 #hrg .clinic{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
 @media (max-width:860px){#hrg .clinic{grid-template-columns:minmax(0,1fr)}}
-#hrg .clinic-head{grid-column:1/-1;background:var(--band-bg);color:var(--on-pink);padding:16px 22.4px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4.8px 16px}
-#hrg .clinic-head h3{font-size:20px;font-weight:700;color:var(--on-pink)}
-#hrg .clinic-head .en{font-size:11.2px;color:var(--on-pink)}
+#hrg .clinic-head{grid-column:1/-1;background:var(--gold);color:var(--on-dark);padding:16px 22.4px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4.8px 16px}
+#hrg .clinic-head h3{font-size:20px;font-weight:700;color:var(--on-dark)}
+#hrg .clinic-head .en{font-size:11.2px;color:var(--on-dark)}
 #hrg .clinic-col{padding:22.4px;display:flex;flex-direction:column;gap:16px;min-width:0}
 #hrg .clinic-col+.clinic-col{border-left:1px solid var(--line)}
 @media (max-width:860px){#hrg .clinic-col+.clinic-col{border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:480px){#hrg .clinic-col{padding:17.6px 16px}}
 #hrg .clinic dl{display:grid;grid-template-columns:88px minmax(0,1fr);gap:9.6px 16px;margin:0}
-#hrg .clinic dt{font-weight:700;font-size:14.08px;color:var(--pink-text);margin:0}
+#hrg .clinic dt{font-weight:700;font-size:14.08px;color:var(--gold);margin:0}
 #hrg .clinic dd{margin:0;line-height:1.65}
-#hrg .clinic .tel-big{font-family:var(--font-en);font-size:25.6px;font-weight:700;letter-spacing:.04em;color:var(--pink-text);text-decoration:none}
+#hrg .clinic .tel-big{font-family:var(--font-en);font-size:25.6px;font-weight:700;letter-spacing:.04em;color:var(--gold);text-decoration:none}
 #hrg .clinic-btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9.6px}
 @media (max-width:420px){#hrg .clinic-btns{grid-template-columns:minmax(0,1fr)}}
 #hrg .clinic-btns .rbtn{min-height:48px;font-size:14.72px}
 #hrg .hours{overflow-x:auto}
 #hrg .hours table{width:100%;min-width:288px;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums;margin:0}
-#hrg .hours th,#hrg .hours td{border:1px solid var(--line-pink);padding:8px 4.8px;line-height:1.4;text-align:center;vertical-align:middle}
-#hrg .hours thead th{background:var(--pink);color:var(--on-pink);font-weight:700;font-size:13.6px}
+#hrg .hours th,#hrg .hours td{border:1px solid var(--line);padding:8px 4.8px;line-height:1.4;text-align:center;vertical-align:middle}
+#hrg .hours thead th{background:var(--dark);color:var(--on-dark);font-weight:600;font-size:13.6px}
 #hrg .hours tbody th{background:var(--beige);font-size:13.12px;font-weight:700;white-space:nowrap;font-family:var(--font-en);color:var(--ink)}
-#hrg .hours td{color:var(--pink-text);font-weight:700;background:var(--card)}
+#hrg .hours td{color:var(--gold);font-weight:700;background:var(--card)}
 #hrg .hours td.off{color:var(--muted);font-weight:400}
 @media (max-width:480px){#hrg .hours th,#hrg .hours td{padding:7.2px 2.4px;font-size:13.6px}#hrg .hours tbody th{font-size:11.52px}}
 #hrg .floor{display:flex;flex-wrap:wrap;gap:7.2px}
 #hrg .floor li{font-size:13.12px;padding:4px 11.2px;border:1px solid var(--line);border-radius:999px;background:var(--tint-2)}
 @media (prefers-reduced-motion: reduce){#hrg *{transition:none!important}}
-/* サイト側の部品（このページだけ）：画面下に固定の予約バー #cta の電話予約と PAGE TOP は配色見本の消化器ページと同じピンク、WEB予約は日吉サイトの黄色に（v0.3.3）。WEB予約はテーマが色を変数で決めるので変数を置き直す（スクリプトが style 属性に var() を書く場合にも効く）。LINE予約は LINE の緑のまま */
-body:has(#hrg) #cta,body:has(#hrg) #cta *{--reservation-sticky-primary:#F2B429;--reservation-sticky-text:#3D2A12}
-/* 幅768px以下ではテーマが WEB予約をオレンジ（#C64F12・白字）に固定するので、それより強い指定で変数の色（黄色）に戻す */
+/* ===== サイト側の部品（このページだけ・v0.4.0 茶×ゴールド） ===== */
+/* 画面下に固定の予約バー #cta と右下に浮く WEB予約：WEB予約は紺（参考サイトと同じ）、電話予約はこげ茶、LINE予約は緑のまま。テーマは色を変数で決めるので変数を置き直す（スクリプトが style 属性に var() を書く場合にも効く） */
+body:has(#hrg) #cta,body:has(#hrg) #cta *{--reservation-sticky-primary:#2B2852;--reservation-sticky-text:#FFFFFF}
+/* 幅768px以下ではテーマが WEB予約をオレンジ（#C64F12・白字）に固定するので、それより強い指定で変数の色（紺）に戻す */
 body:has(#hrg) #cta.reservation-sticky-ui .reservation-sticky-web{background:var(--reservation-sticky-primary)!important;color:var(--reservation-sticky-text)!important;border-color:var(--reservation-sticky-primary)!important}
-body:has(#hrg) #cta.reservation-sticky-ui .reservation-sticky-schedule{background:#FFF2F3!important;color:#C2455A!important}
-body:has(#hrg) #page-top#page-top a{background-color:#FFA0A7!important;color:#622127!important;border-color:#FFA0A7!important}
-/* サイト側の部品（このページだけ）：上のグロナビ（ヘッダーの帯・その下の段・スマホのメニュー）を配色見本の消化器ページの色に。
-   テーマは幅1100px以上の色を @layer clinicHeaderDesktop の中の !important で決めている（層の中の !important は層の外の !important より強い）。
-   同じ層に入れ、より強い指定で上書きする。色の土台はテーマの変数（--hp-main 等）なので、まず変数を置き直す。ピンクの上の文字は読みやすさのため #622127 */
+body:has(#hrg) #cta.reservation-sticky-ui :is(.reservation-sticky-schedule,a.a-button-cta-schedule){background:#4B311E!important;color:#FFFFFF!important;border-color:#60432E!important}
+body:has(#hrg) #cta.reservation-sticky-ui a.a-button-cta-schedule *{color:#FFFFFF!important}
+/* ボタンの形は参考サイトと同じ角ばった形。広い画面の浮いたボタンの影は茶 */
+body:has(#hrg) #cta.reservation-sticky-ui a{border-radius:2px!important}
+body:has(#hrg) #cta.reservation-sticky-ui a.reservation-desktop-only{box-shadow:0 6px 16px rgba(37,27,20,.22)!important}
+/* PAGE TOP：参考サイトと同じ茶の半透明の四角（白い字が読めるよう 75%） */
+body:has(#hrg) #page-top#page-top a{background-color:rgba(75,49,30,.75)!important;color:#FFFFFF!important;border-color:rgba(201,169,110,.6)!important;border-radius:0!important}
+/* 本文の下：「診療内容…」の戻りナビ・ご予約の区画・フッター。テーマの指定が強い（body#… main …）ので #main-content を足して勝つ */
+body:has(#hrg) .patient-specialty-return a{background:#FFFFFF!important;color:#4B311E!important;border-color:#BDA18D!important}
+body:has(#hrg) #main-content .section-cta{font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+body:has(#hrg) #main-content .section-cta .h-section-cta-title em{color:#8B6D31!important}
+body:has(#hrg) #main-content .section-cta .h-cta-title{color:#4B311E!important}
+/* ピンクの内視鏡の絵（SVG画像）は色を変えられないので、茶色がかったゴールドの調子にする */
+body:has(#hrg) #main-content .section-cta .div-cta-icon img{filter:grayscale(1) sepia(1) saturate(1.5) hue-rotate(-12deg) brightness(.78)}
+body:has(#hrg) #main-content .section-cta a.a-button-cta-web{background:#2B2852!important;border-color:#332F62!important;color:#FFFFFF!important}
+body:has(#hrg) #main-content .section-cta a.a-button-cta-web :is(.div-button-title,.p-button-title,.p-button-title *,.p-button-text){color:#FFFFFF!important}
+body:has(#hrg) #main-content .section-cta a.a-button-cta-web .icon{background:#FFFFFF!important;color:#2B2852!important}
+body:has(#hrg) #main-content .section-cta a.a-button-cta-web:is(:hover,:focus-visible){background:#3A3670!important;border-color:#3A3670!important}
+body:has(#hrg) #main-content .section-cta .dl-probrems dt{color:#4B311E!important}
+body:has(#hrg) #main-content .section-cta .div-probrems{background:#F1EBE1!important}
+body:has(#hrg) #main-content .section-cta .div-probrems li{background:#FFFFFF!important;color:#4B311E!important}
+body:has(#hrg) #main-content .section-cta .icon-check-circle{background:#8B6D31!important}
+body:has(#hrg) #main-content .section-cta .icon-check-square{border-color:#8B6D31!important}
+body:has(#hrg) #main-content .section-cta .icon-check-square svg{stroke:#8B6D31!important}
+body:has(#hrg) #main-content .section-cta .patient-contact-help{background:#FAF8F4!important;color:#4B311E!important;border-color:#DDD5CA!important}
+body:has(#hrg) #main-content .section-cta .patient-contact-help a{color:#8B6D31!important}
+/* フッター：テーマは変数 --hp-deep 等で色を決めるので、変数を置き直す */
+body:has(#hrg) #footer{--hp-deep:#251B14!important;--hp-ink:#4B311E!important;--hp-line:#DDD5CA!important;--hp-soft:#FAF8F4!important;--hp-main:#8B6D31!important;font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+/* 上のグロナビ：帯とその下の段はこげ茶。スクロールして浮いた状態（#header.floating）では参考サイトと同じ 70% の透け。
+   透けても読めるよう、上の文字は白（ゴールドは線と飾りだけ）。
+   テーマは幅1100px以上の色を @layer clinicHeaderDesktop の中の !important で決めている（層の中の !important は層の外の !important より強い）。同じ層に入れて上書きする */
 @layer clinicHeaderDesktop{
-body:has(#hrg) #header,body:has(#hrg) #header-local{--hiyoshi-global-header-bg:#FFA0A7!important;--hp-main:#FFA0A7!important;--hp-ink:#A43B48!important;--hp-line:#FFD2D6!important;--hp-soft:#FFF4F5!important;--gd-wine:#B87378!important;--department-menu-accent:#C2455A!important;--department-menu-soft:#FFF4F5!important;--department-menu-line:#FFD2D6!important;--department-menu-hover-ink:#A43B48!important;--department-menu-color:#C2455A!important}
-body:has(#hrg) #header .div-header-global{background:linear-gradient(90deg,#FFA0A7 0%,#E77984 100%)!important;color:#622127!important}
-body:has(#hrg) #header .div-header-global :is(a,p,span,.p-title,.p-title a){color:#622127!important}
-body:has(#hrg) #header .div-header-global .button-menu{color:#622127!important}
-body:has(#hrg) #header .div-header-global .button-menu::before,body:has(#hrg) #header .div-header-global .button-menu::after,body:has(#hrg) #header .div-header-global .button-menu .text{background-color:#622127!important}
-body:has(#hrg) #header .nav-header-global{background-color:#FFA0A7!important;color:#622127!important}
-body:has(#hrg) #header .nav-header-global :is(a,span,summary,li){color:#622127!important}
+body:has(#hrg) #header,body:has(#hrg) #header-local{--hiyoshi-global-header-bg:#251B14!important;--hp-main:#8B6D31!important;--hp-ink:#4B311E!important;--hp-line:#DDD5CA!important;--hp-soft:#FAF8F4!important;--gd-wine:#4B311E!important;--department-menu-accent:#8B6D31!important;--department-menu-soft:#FAF8F4!important;--department-menu-line:#DDD5CA!important;--department-menu-hover-ink:#4B311E!important;--department-menu-color:#8B6D31!important}
+body:has(#hrg) #header :is(.div-header-global,.nav-header-global),body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif!important}
+body:has(#hrg) #header .div-header-global{background:#251B14!important;color:#FFFFFF!important;transition:background-color .3s ease}
+body:has(#hrg) #header.floating .div-header-global{background:rgba(37,27,20,.7)!important}
+body:has(#hrg) #header .div-header-global :is(a,p,span,.p-title,.p-title a){color:#FFFFFF!important}
+body:has(#hrg) #header .div-header-global .button-menu{color:#FFFFFF!important}
+body:has(#hrg) #header .div-header-global .button-menu::before,body:has(#hrg) #header .div-header-global .button-menu::after,body:has(#hrg) #header .div-header-global .button-menu .text{background-color:#FFFFFF!important}
+body:has(#hrg) #header .nav-header-global{background-color:rgba(37,27,20,.97)!important;color:#FFFFFF!important}
+body:has(#hrg) #header .nav-header-global :is(a,span,summary,li){color:#FFFFFF!important}
 @media (min-width:1024px),(min-width:769px) and (orientation:landscape){body:has(#hrg) #header .nav-header-global{background-color:transparent!important}}
-body:has(#hrg) #header .div-header-local,body:has(#hrg) #header .div-header-local .div-header-local-body{background-color:#F6F2F0!important;color:#A43B48!important;border-color:#FFD2D6!important}
-body:has(#hrg) #header .div-header-local .h-title,body:has(#hrg) #header .div-header-local .h-title a{color:#B87378!important;border-color:#FFA0A7!important}
-body:has(#hrg) #header .div-header-local .button-menu{background:#FFA0A7!important;border-color:#FFA0A7!important;color:#622127!important}
-body:has(#hrg) #header .patient-specialty-toolbar>a,body:has(#hrg) #header .patient-specialty-toolbar>details>summary{color:#A43B48!important}
-body:has(#hrg) #header .patient-specialty-toolbar>a.patient-specialty-guide,body:has(#hrg) #header .patient-specialty-toolbar>.patient-specialty-guide{background:#FFA0A7!important;border-color:#FFA0A7!important;color:#622127!important}
-body:has(#hrg) #header .patient-specialty-toolbar a[aria-current="page"]:not(.patient-specialty-guide){box-shadow:#E77984 0 -3px inset!important}
-body:has(#hrg) #header .patient-specialty-toolbar details :is(ul,li){border-color:#FFD2D6!important}
-body:has(#hrg) #header .patient-specialty-toolbar details :is(ul,li) :is(a,summary){color:#C2455A!important}
-body:has(#hrg) #header :is(a,button,summary):focus-visible{outline-color:#C2455A!important}
+body:has(#hrg) #header .div-header-local{background-color:#2F241B!important;color:#FFFFFF!important;border-color:rgba(201,169,110,.35)!important;transition:background-color .3s ease}
+body:has(#hrg) #header .div-header-local .div-header-local-body{background-color:transparent!important;color:#FFFFFF!important;border-color:rgba(201,169,110,.35)!important}
+body:has(#hrg) #header.floating .div-header-local{background-color:rgba(37,27,20,.7)!important}
+body:has(#hrg) #header .div-header-local .h-title,body:has(#hrg) #header .div-header-local .h-title a{color:#FFFFFF!important;border-color:#8B6D31!important}
+body:has(#hrg) #header .div-header-local .button-menu{background:#8B6D31!important;border-color:#8B6D31!important;color:#FFFFFF!important}
+body:has(#hrg) #header .patient-specialty-toolbar>a,body:has(#hrg) #header .patient-specialty-toolbar>details>summary{color:#FFFFFF!important}
+body:has(#hrg) #header .patient-specialty-toolbar>a.patient-specialty-guide,body:has(#hrg) #header .patient-specialty-toolbar>.patient-specialty-guide{background:#8B6D31!important;border-color:#A3843F!important;color:#FFFFFF!important}
+body:has(#hrg) #header .patient-specialty-toolbar a[aria-current="page"]:not(.patient-specialty-guide){box-shadow:#C9A96E 0 -2px inset!important}
+body:has(#hrg) #header .patient-specialty-toolbar details :is(ul,li){border-color:#DDD5CA!important}
+body:has(#hrg) #header .patient-specialty-toolbar details :is(ul,li) :is(a,summary){color:#4B311E!important}
+body:has(#hrg) #header :is(a,button,summary):focus-visible{outline-color:#C9A96E!important}
 }
 </style>
 <div id="hrg">
@@ -897,7 +937,7 @@ body:has(#hrg) #header :is(a,button,summary):focus-visible{outline-color:#C2455A
           <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/gastroenterology-endoscopy/">消化器内科のページ</a>
           <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=9dc0bc78-c331-4cc5-b5cd-c92d39c1df8b" target="_blank" rel="noopener">診察WEB予約</a>
           <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico"><use href="#hrg-i-pin"/></svg>Google Map</a>
-          <a class="rbtn" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener">LINE予約</a>
+          <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener">LINE予約</a>
         </div>
       </div>
       <div class="clinic-col">
@@ -1153,7 +1193,7 @@ body:has(#hrg) #header :is(a,button,summary):focus-visible{outline-color:#C2455A
 	<script src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/pagetop.js"></script>
 	
 <script data-wp-strategy="defer" defer id="hiyoshi-reservation-sticky-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/reservation-sticky.js?ver=1795911603"></script>
-<script data-wp-strategy="defer" defer id="hiyoshi-patient-contact-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/patient-contact-navigation.js?ver=1795971008"></script>
+<script data-wp-strategy="defer" defer id="hiyoshi-patient-contact-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/patient-contact-navigation.js?ver=1796028863"></script>
 <script id="wp-emoji-settings" type="application/json">
 {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://hiyoshi-cocoromi-cl.jp/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
 </script>
@@ -1165,8 +1205,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   </body>
 </html>
 
-<!-- Dynamic page generated in 0.298 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-11-30 17:25:29 -->
+<!-- Dynamic page generated in 0.270 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-11-30 18:11:01 -->
 
 <!-- Compression = gzip -->
 <!-- super cache -->
