@@ -100,7 +100,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel="icon" href="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" />
 <meta name="msapplication-TileImage" content="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-site-icon-512-300x300.png" />
-<link rel="stylesheet" id="wp-custom-css" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/additional-published.css?ver=763746bd87c683d8" media="all">
+<link rel="stylesheet" id="wp-custom-css" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/additional-published.css?ver=cc1270ea0bf5632d" media="all">
 <script id="tablet-band-rt">
 (function () {
   'use strict';
@@ -360,7 +360,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</header>
 
 <div>
-<!-- 予約・受診方法について（試作 v0.4.0・2026-11-30・配色＝茶×ゴールド（参考：武蔵小杉の内視鏡クリニックのサイトの色づかい。こげ茶の地・黄土色のゴールド・角ばった茶のボタン・WEB予約は紺・上のメニューは浮いたら7割の透け）・明朝体。上のグロナビ・画面下の予約バー・PAGE TOP・本文の下の予約の区画・フッターもこのページだけこの色。v0.3.4 で予約の手順の文言を院の指示どおりに訂正）：消化器内科ページの内容を、仙台の予約案内ページの構成で組み直したもの。CSSは #hrg の中だけに効く。見出し(h1)・パンくず・予約バー・フッターはテーマが出す -->
+<!-- 予約・受診方法について（試作 v0.4.1・2026-11-30・配色＝茶×ゴールド（参考：武蔵小杉の内視鏡クリニックのサイトの色づかい。こげ茶の地・黄土色のゴールド・角ばった茶のボタン・WEB予約は紺・上のメニューは浮いたら約6割の濃さ＋すりガラスのぼかし）・明朝体。上のグロナビ・画面下の予約バー・PAGE TOP・本文の下の予約の区画・フッターもこのページだけこの色。v0.3.4 で予約の手順の文言を院の指示どおりに訂正）：消化器内科ページの内容を、仙台の予約案内ページの構成で組み直したもの。CSSは #hrg の中だけに効く。見出し(h1)・パンくず・予約バー・フッターはテーマが出す -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700&display=swap">
 <style>
@@ -401,7 +401,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 @media (max-width:640px){#hrg .choices{grid-template-columns:minmax(0,1fr)}}
 #hrg .choice{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12.8px;padding:17.6px 16px;background:var(--card);border:1px solid var(--line-gold);text-decoration:none;color:var(--ink);overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease,background-color .15s ease}
 #hrg .choice:hover{transform:translateY(-2px);background:var(--tint-2)}
-#hrg .choice-ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--brown);color:var(--gold-light)}
+#hrg .choice-ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(139,109,49,.12);box-shadow:inset 0 0 0 1px rgba(139,109,49,.35);color:var(--brown)}
 #hrg .choice-ico .ico{width:25.6px;height:25.6px}
 #hrg .choice b{display:block;font-size:clamp(17.6px,2.2vw,20.8px);color:var(--gold);line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
 #hrg .choice small{display:block;color:var(--muted);font-size:13.6px;line-height:1.5;margin-top:3.2px}
@@ -597,14 +597,14 @@ body:has(#hrg) #main-content .section-cta .patient-contact-help{background:#FAF8
 body:has(#hrg) #main-content .section-cta .patient-contact-help a{color:#8B6D31!important}
 /* フッター：テーマは変数 --hp-deep 等で色を決めるので、変数を置き直す */
 body:has(#hrg) #footer{--hp-deep:#251B14!important;--hp-ink:#4B311E!important;--hp-line:#DDD5CA!important;--hp-soft:#FAF8F4!important;--hp-main:#8B6D31!important;font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif}
-/* 上のグロナビ：帯とその下の段はこげ茶。スクロールして浮いた状態（#header.floating）では参考サイトと同じ 70% の透け。
+/* 上のグロナビ：帯とその下の段はこげ茶。少しスクロールしたら（html.hrg-scrolled）62% の濃さで透け、下はすりガラスのようにぼかす。
    透けても読めるよう、上の文字は白（ゴールドは線と飾りだけ）。
    テーマは幅1100px以上の色を @layer clinicHeaderDesktop の中の !important で決めている（層の中の !important は層の外の !important より強い）。同じ層に入れて上書きする */
 @layer clinicHeaderDesktop{
 body:has(#hrg) #header,body:has(#hrg) #header-local{--hiyoshi-global-header-bg:#251B14!important;--hp-main:#8B6D31!important;--hp-ink:#4B311E!important;--hp-line:#DDD5CA!important;--hp-soft:#FAF8F4!important;--gd-wine:#4B311E!important;--department-menu-accent:#8B6D31!important;--department-menu-soft:#FAF8F4!important;--department-menu-line:#DDD5CA!important;--department-menu-hover-ink:#4B311E!important;--department-menu-color:#8B6D31!important}
 body:has(#hrg) #header :is(.div-header-global,.nav-header-global),body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif!important}
 body:has(#hrg) #header .div-header-global{background:#251B14!important;color:#FFFFFF!important;transition:background-color .3s ease}
-body:has(#hrg) #header.floating .div-header-global{background:rgba(37,27,20,.7)!important}
+html.hrg-scrolled body:has(#hrg) #header .div-header-global{background:rgba(37,27,20,.62)!important}
 body:has(#hrg) #header .div-header-global :is(a,p,span,.p-title,.p-title a){color:#FFFFFF!important}
 body:has(#hrg) #header .div-header-global .button-menu{color:#FFFFFF!important}
 body:has(#hrg) #header .div-header-global .button-menu::before,body:has(#hrg) #header .div-header-global .button-menu::after,body:has(#hrg) #header .div-header-global .button-menu .text{background-color:#FFFFFF!important}
@@ -613,7 +613,8 @@ body:has(#hrg) #header .nav-header-global :is(a,span,summary,li){color:#FFFFFF!i
 @media (min-width:1024px),(min-width:769px) and (orientation:landscape){body:has(#hrg) #header .nav-header-global{background-color:transparent!important}}
 body:has(#hrg) #header .div-header-local{background-color:#2F241B!important;color:#FFFFFF!important;border-color:rgba(201,169,110,.35)!important;transition:background-color .3s ease}
 body:has(#hrg) #header .div-header-local .div-header-local-body{background-color:transparent!important;color:#FFFFFF!important;border-color:rgba(201,169,110,.35)!important}
-body:has(#hrg) #header.floating .div-header-local{background-color:rgba(37,27,20,.7)!important}
+html.hrg-scrolled body:has(#hrg) #header .div-header-local{background-color:rgba(37,27,20,.62)!important}
+html.hrg-scrolled body:has(#hrg) #header :is(.div-header-global,.div-header-local)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15)}
 body:has(#hrg) #header .div-header-local .h-title,body:has(#hrg) #header .div-header-local .h-title a{color:#FFFFFF!important;border-color:#8B6D31!important}
 body:has(#hrg) #header .div-header-local .button-menu{background:#8B6D31!important;border-color:#8B6D31!important;color:#FFFFFF!important}
 body:has(#hrg) #header .patient-specialty-toolbar>a,body:has(#hrg) #header .patient-specialty-toolbar>details>summary{color:#FFFFFF!important}
@@ -962,6 +963,7 @@ body:has(#hrg) #header :is(a,button,summary):focus-visible{outline-color:#C9A96E
   </div>
 </section>
 </div>
+<script>/* 少しスクロールしたら上のメニューを透かす目印（html.hrg-scrolled）を付け外しする。このページだけ */(function(){var d=document.documentElement,t=0;function f(){d.classList.toggle("hrg-scrolled",(window.scrollY||window.pageYOffset||0)>24)}window.addEventListener("scroll",function(){if(!t){t=requestAnimationFrame(function(){t=0;f()})}},{passive:true});f()})();</script>
 
 </div>
 
@@ -1205,8 +1207,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   </body>
 </html>
 
-<!-- Dynamic page generated in 0.270 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-11-30 18:11:01 -->
+<!-- Dynamic page generated in 0.256 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-11-30 18:24:10 -->
 
 <!-- Compression = gzip -->
 <!-- super cache -->
