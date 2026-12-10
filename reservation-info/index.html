@@ -11,10 +11,10 @@
     <meta name="format-detection" content="telephone=no">
 		<link rel="shortcut icon" href="https://hiyoshi-cocoromi-cl.jp/favicon.ico">
 	  
-    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/common.css?1796874798">
-    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/style.css?1796874798">
-    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/effect.css?1796874798">
-	<link rel="stylesheet" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/animation.css?1796874798">
+    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/common.css?1796875158">
+    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/style.css?1796875158">
+    <link rel="stylesheet" type="text/css" media="all" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/css/effect.css?1796875158">
+	<link rel="stylesheet" href="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/animation.css?1796875158">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,8 +152,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=global-styles-inline-css */
 </style>
 
-<link rel='stylesheet' id='hiyoshi-reservation-sticky-css' href='https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/reservation-sticky.body-gastroenterology-endoscopy.1d39bc00982b4ca9.css?ver=1796874798' media='all' />
-<link rel='stylesheet' id='hiyoshi-patient-contact-css' href='https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/patient-contact-navigation.css?ver=1796874798' media='all' />
+<link rel='stylesheet' id='hiyoshi-reservation-sticky-css' href='https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/reservation-sticky.body-gastroenterology-endoscopy.1d39bc00982b4ca9.css?ver=1796875158' media='all' />
+<link rel='stylesheet' id='hiyoshi-patient-contact-css' href='https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/css/patient-contact-navigation.css?ver=1796875158' media='all' />
 
 <meta name="generator" content="WordPress 7.2" />
 
@@ -510,6 +510,21 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       text-wrap: balance !important;
       line-break: strict;
     }
+    /* Medicine articles use one outer gutter; ordinary Japanese lines fill it. */
+    #main-content.medicine-page :is(.medicine-page__header h1, .medicine-article :is(p, h2, h3, h4, h5, h6, li, dt, dd, summary, blockquote, figcaption), .medicine-page__toc a) {
+      text-wrap: wrap !important;
+      word-break: normal !important;
+      line-break: strict;
+      overflow-wrap: anywhere;
+    }
+  }
+  #main-content.medicine-page {
+    padding-inline: max(12px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-right));
+  }
+  #main-content.medicine-page .medicine-article {
+    padding-inline: 0;
+    border-inline: 0;
+    border-radius: 0;
   }
 }
 @media (max-width:767px) { .hy-line-ending { white-space: nowrap !important; } }
@@ -543,7 +558,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
   function endingRange(el) {
     if (el.querySelector('p,li,dd,h2,h3,h4,table,.hy-line-ending') ||
-        el.closest('nav,[aria-hidden="true"],[contenteditable="true"]')) return;
+        el.closest('.medicine-page,nav,[aria-hidden="true"],[contenteditable="true"]')) return;
     if (!el.getClientRects().length || el.clientHeight === 0) return;
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     let last;
@@ -1104,6 +1119,9 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 
 /* v0.5.3：「内視鏡検査を希望」の枠の地を、手順1のカードの地（.bg-block と同じ淡いピンク）に */
 #hrg #hrg-endoscopy{background:var(--beige)}
+/* v0.5.4：「2 内視鏡検査の予約は…」の上を広く（区切り）・「以下の費用は…」を上の枠に寄せる */
+#hrg #hrg-h-endo{margin-top:28px}
+#hrg #hrg-endo-reserve{margin-top:-32px}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
@@ -1187,7 +1205,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 </section>
 
 <!-- 内視鏡検査の予約（構成：仙台 予約案内の「胃カメラの予約／大腸カメラの予約」） -->
-<section class="block" aria-label="内視鏡検査の予約">
+<section class="block" id="hrg-endo-reserve" aria-label="内視鏡検査の予約">
   <p class="small">以下の費用は、保険診療で検査する場合の自己負担額の目安です。保険適用は症状や診察結果により判断します。</p>
 
   <div class="block" id="hrg-gastro">
@@ -1677,11 +1695,11 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
     </svg>
 
     <script defer src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/js/jquery-4.0.0.min.js"></script>
-    <script defer src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/js/common.js?1796874798"></script>
+    <script defer src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/js/common.js?1796875158"></script>
 	<script defer src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/pagetop.js"></script>
 	
-<script data-wp-strategy="defer" defer fetchpriority="low" id="hiyoshi-reservation-sticky-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/reservation-sticky.js?ver=1796874798"></script>
-<script data-wp-strategy="defer" defer fetchpriority="low" id="hiyoshi-patient-contact-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/patient-contact-navigation.js?ver=1796874798"></script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="hiyoshi-reservation-sticky-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/reservation-sticky.js?ver=1796875158"></script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="hiyoshi-patient-contact-js" src="https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/asset/js/patient-contact-navigation.js?ver=1796875158"></script>
 <script id="wp-emoji-settings" type="application/json">
 {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://hiyoshi-cocoromi-cl.jp/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
 </script>
@@ -1693,8 +1711,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   </body>
 </html>
 
-<!-- Dynamic page generated in 0.288 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-12-10 12:58:28 -->
+<!-- Dynamic page generated in 0.282 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-10 13:32:28 -->
 
 <!-- Compression = gzip -->
 <!-- super cache -->

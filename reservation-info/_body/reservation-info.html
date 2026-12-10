@@ -279,6 +279,9 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 
 /* v0.5.3：「内視鏡検査を希望」の枠の地を、手順1のカードの地（.bg-block と同じ淡いピンク）に */
 #hrg #hrg-endoscopy{background:var(--beige)}
+/* v0.5.4：「2 内視鏡検査の予約は…」の上を広く（区切り）・「以下の費用は…」を上の枠に寄せる */
+#hrg #hrg-h-endo{margin-top:28px}
+#hrg #hrg-endo-reserve{margin-top:-32px}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
@@ -362,7 +365,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 </section>
 
 <!-- 内視鏡検査の予約（構成：仙台 予約案内の「胃カメラの予約／大腸カメラの予約」） -->
-<section class="block" aria-label="内視鏡検査の予約">
+<section class="block" id="hrg-endo-reserve" aria-label="内視鏡検査の予約">
   <p class="small">以下の費用は、保険診療で検査する場合の自己負担額の目安です。保険適用は症状や診察結果により判断します。</p>
 
   <div class="block" id="hrg-gastro">
