@@ -276,6 +276,9 @@
 body:has(#hrg){background:linear-gradient(180deg,rgba(255,255,255,0) 0,rgba(255,255,255,0) 200px,#FFFFFF 440px) no-repeat 0 0/100% 440px,linear-gradient(105deg,#FAEEED 0%,#FAF6F0 78%) no-repeat 0 0/100% 440px,#FFFFFF!important}
 /* ページの題：①と同じ明朝体。色・下線はテーマのまま（えんじ） */
 body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",serif!important;font-weight:600!important;letter-spacing:.08em}
+
+/* v0.5.3：「内視鏡検査を希望」の枠の地を、手順1のカードの地（.bg-block と同じ淡いピンク）に */
+#hrg #hrg-endoscopy{background:var(--beige)}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
@@ -300,7 +303,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
   <p class="lead">ご予約は<strong>WEB・LINE・電話</strong>で承ります。予約方法や診療科がわからない方は、お電話でお問い合わせください（<a href="tel:0453309428" class="num">045-330-9428</a>・お電話は診療時間内にお願いいたします）。</p>
   <p class="small"><strong>持ち物</strong>　マイナ保険証または資格確認書。お持ちの方は、お薬手帳・健診結果・紹介状。<a href="https://hiyoshi-cocoromi-cl.jp/for-patient/">初めて受診される方へのご案内</a></p>
 
-  <h3 class="h4"><span class="step">1</span>ご希望の内容を選んで、タップして進んでください</h3>
+  <h3 class="h4"><span class="step">1</span>外来と内視鏡、それぞれご希望の内容を選んでください</h3>
   <div class="bg-block">
     <div class="choices">
       <a class="choice" href="#hrg-outpatient">
@@ -315,8 +318,6 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
       </a>
     </div>
   </div>
-
-  <h3 class="h4"><span class="step">2</span>外来と内視鏡、それぞれご希望の内容を選んでください</h3>
 
   <div class="border-block" id="hrg-outpatient">
     <div class="tree"><span class="node"><svg class="ico"><use href="#hrg-i-steth"/></svg>外来診察を希望</span></div>
@@ -346,6 +347,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
     </div>
   </div>
 
+  <h3 class="h4" id="hrg-h-endo"><span class="step">2</span>内視鏡検査の予約は、下記から選んでお進みください</h3>
   <div class="border-block" id="hrg-endoscopy">
     <div class="tree">
       <span class="node"><svg class="ico"><use href="#hrg-i-scope"/></svg>内視鏡検査を希望</span>
@@ -360,8 +362,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 </section>
 
 <!-- 内視鏡検査の予約（構成：仙台 予約案内の「胃カメラの予約／大腸カメラの予約」） -->
-<section class="block" aria-labelledby="hrg-h-endo">
-  <h2 class="band-h" id="hrg-h-endo">内視鏡検査の予約は、下記から選んでお進みください</h2>
+<section class="block" aria-label="内視鏡検査の予約">
   <p class="small">以下の費用は、保険診療で検査する場合の自己負担額の目安です。保険適用は症状や診察結果により判断します。</p>
 
   <div class="block" id="hrg-gastro">
