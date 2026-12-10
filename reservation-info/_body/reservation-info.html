@@ -294,6 +294,8 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 #hrg #hrg-endoscopy .branches::before,#hrg #hrg-endoscopy .branch::before,#hrg #hrg-endoscopy .branch::after{display:none}
 #hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:700px){#hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:minmax(0,1fr)}}
+/* v0.5.6：クリニックのご案内は 左＝診療時間の表・右＝連絡先とボタン（表の列を広く 1.15：1） */
+@media (min-width:861px){#hrg .clinic{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
@@ -615,19 +617,6 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
         <span class="en">Hiyoshi Cocoromi Clinic</span>
       </div>
       <div class="clinic-col">
-        <dl>
-          <dt>TEL</dt><dd><a class="tel-big" href="tel:0453309428">045-330-9428</a><br><span class="small">お電話は診療時間内にお願いいたします。</span></dd>
-          <dt>住所</dt><dd>〒223-0061<br>神奈川県横浜市港北区日吉2-1-4</dd>
-          <dt>最寄駅</dt><dd>東急東横線・目黒線、横浜市営地下鉄グリーンライン日吉駅西口直結 東急百貨店隣接</dd>
-        </dl>
-        <div class="clinic-btns">
-          <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/gastroenterology-endoscopy/">消化器内科のページ</a>
-          <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=9dc0bc78-c331-4cc5-b5cd-c92d39c1df8b" target="_blank" rel="noopener">診察WEB予約</a>
-          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico"><use href="#hrg-i-pin"/></svg>Google Map</a>
-          <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener">LINE予約</a>
-        </div>
-      </div>
-      <div class="clinic-col">
         <h4 class="h5">消化器内科の曜日別診療時間</h4>
         <div class="hours">
           <table>
@@ -644,6 +633,19 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
         <ul class="floor">
           <li>服薬室完備</li><li>専用待合スペース</li><li>リカバリースペース</li><li>男女別更衣室</li>
         </ul>
+      </div>
+      <div class="clinic-col">
+        <dl>
+          <dt>TEL</dt><dd><a class="tel-big" href="tel:0453309428">045-330-9428</a><br><span class="small">お電話は診療時間内にお願いいたします。</span></dd>
+          <dt>住所</dt><dd>〒223-0061<br>神奈川県横浜市港北区日吉2-1-4</dd>
+          <dt>最寄駅</dt><dd>東急東横線・目黒線、横浜市営地下鉄グリーンライン日吉駅西口直結 東急百貨店隣接</dd>
+        </dl>
+        <div class="clinic-btns">
+          <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/gastroenterology-endoscopy/">消化器内科のページ</a>
+          <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=9dc0bc78-c331-4cc5-b5cd-c92d39c1df8b" target="_blank" rel="noopener">診察WEB予約</a>
+          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico"><use href="#hrg-i-pin"/></svg>Google Map</a>
+          <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener">LINE予約</a>
+        </div>
       </div>
     </article>
   </div>
