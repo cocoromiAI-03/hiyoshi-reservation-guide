@@ -294,6 +294,8 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 #hrg #hrg-endoscopy .branches::before,#hrg #hrg-endoscopy .branch::before,#hrg #hrg-endoscopy .branch::after{display:none}
 #hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:700px){#hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:minmax(0,1fr)}}
+/* v0.5.8：クリニックのご案内は 左＝診療時間の表・右＝連絡先とボタンを同じ幅（1：1） */
+@media (min-width:861px){#hrg .clinic{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
