@@ -1122,6 +1122,18 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 /* v0.5.4：「2 内視鏡検査の予約は…」の上を広く（区切り）・「以下の費用は…」を上の枠に寄せる */
 #hrg #hrg-h-endo{margin-top:28px}
 #hrg #hrg-endo-reserve{margin-top:-32px}
+/* v0.5.5：「内視鏡検査を希望」の下を「保険診療」「自費診療」の2つの組に。木の線は外す（外来診察の枠と同じ「札 → 中身」） */
+#hrg #hrg-endoscopy .pay-group{display:flex;flex-direction:column;gap:12px}
+#hrg #hrg-endoscopy .pay-self{border-top:1px solid #DFBEC3;padding-top:20px;margin-top:4px}
+#hrg #hrg-endoscopy .pay-head{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;line-height:1.5}
+#hrg #hrg-endoscopy .pay-tag{flex:none;display:inline-block;padding:3px 12px;border:1px solid #9B3543;border-radius:2px;font-size:14px;font-weight:700;letter-spacing:.08em;line-height:1.5}
+#hrg #hrg-endoscopy .pay-ins .pay-tag{background:linear-gradient(135deg,#9B3543,#7F2B37);color:#FFFFFF}
+#hrg #hrg-endoscopy .pay-self .pay-tag{background:#FFFFFF;color:#702637}
+#hrg #hrg-endoscopy .pay-who{color:#4D534B;font-size:14.4px}
+#hrg #hrg-endoscopy .branches{padding:0}
+#hrg #hrg-endoscopy .branches::before,#hrg #hrg-endoscopy .branch::before,#hrg #hrg-endoscopy .branch::after{display:none}
+#hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){#hrg #hrg-endoscopy .pay-self .branches{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!-- ↓ ② の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#9b3543!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#9b3543;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_gastro/images/icon-endoscope.svg) center/contain no-repeat}.section-cta .h-cta-title{color:#9b3543!important}</style>
@@ -1156,7 +1168,7 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
       </a>
       <a class="choice" href="#hrg-endoscopy">
         <span class="choice-ico"><svg class="ico"><use href="#hrg-i-scope"/></svg></span>
-        <span><b>内視鏡検査を希望</b><small>胃カメラ・大腸カメラ・同日検査</small></span>
+        <span><b>内視鏡検査を希望</b><small>胃カメラ・大腸カメラ・同日検査・内視鏡ドック</small></span>
         <span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span>
       </a>
     </div>
@@ -1192,13 +1204,19 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
 
   <h3 class="h4" id="hrg-h-endo"><span class="step">2</span>内視鏡検査の予約は、下記から選んでお進みください</h3>
   <div class="border-block" id="hrg-endoscopy">
-    <div class="tree">
-      <span class="node"><svg class="ico"><use href="#hrg-i-scope"/></svg>内視鏡検査を希望</span>
-      <span class="tree-stem" aria-hidden="true"></span>
+    <div class="tree"><span class="node"><svg class="ico"><use href="#hrg-i-scope"/></svg>内視鏡検査を希望</span></div>
+    <div class="pay-group pay-ins">
+      <p class="pay-head"><span class="pay-tag">保険診療</span><span class="pay-who">症状がある方・便潜血陽性など健診で異常を指摘された方</span></p>
       <ul class="branches">
         <li class="branch"><a href="#hrg-gastro"><span><b>胃カメラ検査</b>を受けたい<small>検査時間 5〜10分</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
         <li class="branch"><a href="#hrg-colon"><span><b>大腸カメラ検査</b>を受けたい<small>まず事前診察から</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
         <li class="branch"><a href="#hrg-sameday"><span><b>胃・大腸カメラ</b>を同じ日に受けたい<small>同日検査</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
+      </ul>
+    </div>
+    <div class="pay-group pay-self">
+      <p class="pay-head"><span class="pay-tag">自費診療</span><span class="pay-who">症状はないが、胃や大腸の状態を確認したい方</span></p>
+      <ul class="branches">
+        <li class="branch"><a href="#hrg-dock"><span><b>内視鏡ドック</b>を受けたい<small>2027年2月開始予定</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
       </ul>
     </div>
   </div>
@@ -1346,6 +1364,9 @@ body:has(#hrg) #header-local h1{font-family:"Zen Old Mincho","Yu Mincho","YuMinc
   <div class="block" id="hrg-dock">
     <h3 class="h4">内視鏡ドック（自費診療）</h3>
     <p>症状がない方の、がんの早期発見のための検査です。症状のない方が予防目的で受ける内視鏡ドックは自費診療です。</p>
+    <div class="note">
+      <p><strong>自費の内視鏡ドックは2027年2月開始予定です。</strong>開始日や予約受付については、決まり次第ご案内します。</p>
+    </div>
     <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/gastroenterology-endoscopy/dock/" style="align-self:flex-start;min-width:min(100%,320px)">内視鏡ドックのご案内</a>
   </div>
 </section>
